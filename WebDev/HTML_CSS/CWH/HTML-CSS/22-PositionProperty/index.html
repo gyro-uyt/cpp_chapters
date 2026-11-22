@@ -6,29 +6,29 @@
     <title>Position Property</title>
     <style>
       * {
-        background-color: white;
+        background-color: rgb(0, 0, 0);
         padding: 0;
         margin: 0;
       }
       .box {
-        border: 2px solid black;
+        border: 2px solid rgb(255, 208, 0);
         width: 80vw;
         height: 340px;
         padding: 3px;
         margin: 3px;
       }
       .box1 {
-        background-color: aquamarine;
+        background-color: rgb(8, 179, 122);
         /* position: static; top, bottom, left, right are inaccessible */
         position: sticky; /* sticks at top, useful for making nav bar */
-        top: 0px;
+        top: 10px;
         height: 100px;
         width: 100%;
         padding: 0;
         margin: 0;
       }
       .box2 {
-        background-color: bisque;
+        background-color: rgb(173, 6, 159);
         position: relative; /* we can set top, bottom, left, right */
         top: 20px;
         left: 10px;
@@ -77,5 +77,5 @@ Summary:-
 
     4) position: fixed; will keep the element in place when scrolled, in other words: fixed to the viewport
     5) position: sticky; mix of relative and fixed. Will act as relative but as soon as we scroll, it will act as fixed (ex: nav bar)
-    6) z-index: if 2 or moreelements overlap each other while setting the position, we can define z-index, higher the z-index value, higher it will be placed in the front
+    6) z-index: if 2 or more elements overlap each other while setting the position, we can define z-index, higher the z-index value, higher it will be placed in the front
 -->
