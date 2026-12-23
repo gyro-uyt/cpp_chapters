@@ -1,8 +1,8 @@
 # function = a block of reusable code
-#     place () after name of function to invoke the function
+#            place () after name of function to invoke the function
 
 # return = statement used to end a function
-#     and send a result back to the caller
+#          and send a result back to the caller
 
 # Types of Arguments:  1. positional, 2. default, 3. keyword, 4. arbitrary
 
@@ -53,7 +53,7 @@ print()
 
 # Note: Positional arguments must precede keyword arguments in a function call
 
-## Arbitrary Arguments (*args & **kwargs)
+## 4. Arbitrary Arguments (*args & **kwargs)
 
 # Definition: Allows passing a variable number of arguments.
 #     *args: Collects extra positional arguments as a tuple.

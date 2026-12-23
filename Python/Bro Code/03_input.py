@@ -1,4 +1,4 @@
-# input() os a function that prompts the user to enter data, it returns the entered data as string
+# input() is a function that prompts the user to enter data, it returns the entered data as string
 
 name = input("What is your name?: ")
 age = int(input("How old are you?: "))
