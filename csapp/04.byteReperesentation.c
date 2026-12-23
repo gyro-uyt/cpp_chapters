@@ -22,9 +22,10 @@ void test_show_bytes(int val) {
   show_float(fval);
   show_pointer(pval);
 }
+
 int main() {
   int n = 12345;
   test_show_bytes(n);
-
+  char c = 23;
   return 0;
 }
